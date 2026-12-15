@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'az.devetname.studio'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'az.devetname.studio'
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
